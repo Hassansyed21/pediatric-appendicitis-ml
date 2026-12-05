@@ -1,5 +1,7 @@
 # AppendiScope: pediatric appendicitis risk model
 
+**🔗 Live: [pediatric-appendicitis-ml.hsyed6712.workers.dev](https://pediatric-appendicitis-ml.hsyed6712.workers.dev)**. Runs entirely in your browser.
+
 AppendiScope is a transparent machine-learning model for children with suspected appendicitis. It was trained on the Regensburg Pediatric Appendicitis Dataset (780 children with a recorded diagnosis, 463 of whom had appendicitis).
 
 It runs in the browser in two stages:
